@@ -33,9 +33,9 @@ _Stability_: if the Pow Chain becomes too difficulty to mine (as the result of t
 _Throughput_: With PoS combined, the system can produce a block every 20 seconds like some other PoS systems.
 _Security_: the adversary needs to have majority of both compuing power and stake to attack the system.
 
-## 3.2 Novel Blockchains Structure 
+## 3.2 Blockchains Structure 
 TBD
 
 ![](https://user-images.githubusercontent.com/82968967/116750675-d1052880-a9d0-11eb-99ce-2bcfb0058b53.png)
-## 3.3 Novel Zero-sum Blockchain PoW/PoS Difficulty Adjustment Mechanism
+## 3.3 Zero-sum Blockchain PoW/PoS Difficulty Adjustment Mechanism
 TBD
