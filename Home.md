@@ -1,6 +1,7 @@
 # **Zero-sum Cryptocurrency System: A New Approach to Design a Scalable Blockchain Protocol**
 
 Author: Tuyet Duong 
+
 Email: duongtt3@alumni.vcu.edu
 
 ## 1, Abstract
