@@ -25,9 +25,15 @@ The 2-hop (Twinscoin) idea is to combine PoW and PoS to protect blockchain like 
 
 ## 3, Zero-sum Blockchain
 
-3.1 Design Idea Instead of having two chains (Pow and PoS chains) produce blocks at the same rate as in the 2-hop design (one PoW block - on PoS block). I propose to let each chain grow at its own rate; however, the growth rate of each chain is adjusted based on the throughput of the other chain. There are three main benefits as follows:
+## 3.1 Design Idea 
 
-Stability: if the Pow Chain becomes too difficulty to mine (as the result of too much mining power invested while less stake contributed to maintain the PoS chain), people are incentivized to work on the PoS chain (this chain is easier to mine because the PoS difficulty is the inverse of PoW difficulty). This helps with the issues of too much mining power spent for PoW blockchain as in Bitcoin for the same throughput of 10 minutes a block. Also, if the PoS chain is too difficulty to mine, then people are incentivezed to move to the PoW chain. We can see that the two leader elections (PoW and PoS) become a zero-sum game, and the system will itself adjust to a balance state.
-Throughput: With PoS combined, the system can produce a block every 20 seconds like some other PoS systems.
-Security: the adversary needs to have majority of both compuing power and stake to attack the system.
-5.2 Novel Blockchains Structure 6.3 Novel Zero-sum Blockchain PoW/PoS Difficulty Adjustment Mechanism
+Instead of having two chains (Pow and PoS chains) produce blocks at the same rate as in the 2-hop design (one PoW block - on PoS block). I propose to let each chain grow at its own rate; however, the growth rate of each chain is adjusted based on the throughput of the other chain. There are three main benefits as follows:
+
+_Stability_: if the Pow Chain becomes too difficulty to mine (as the result of too much mining power invested while less stake contributed to maintain the PoS chain), people are incentivized to work on the PoS chain (this chain is easier to mine because the PoS difficulty is the inverse of PoW difficulty). This helps with the issues of too much mining power spent for PoW blockchain as in Bitcoin for the same throughput of 10 minutes a block. Also, if the PoS chain is too difficulty to mine, then people are incentivezed to move to the PoW chain. We can see that the two leader elections (PoW and PoS) become a zero-sum game, and the system will itself adjust to a balance state.
+_Throughput_: With PoS combined, the system can produce a block every 20 seconds like some other PoS systems.
+_Security_: the adversary needs to have majority of both compuing power and stake to attack the system.
+
+## 3.2 Novel Blockchains Structure 
+TBD
+## 3.3 Novel Zero-sum Blockchain PoW/PoS Difficulty Adjustment Mechanism
+TBD
