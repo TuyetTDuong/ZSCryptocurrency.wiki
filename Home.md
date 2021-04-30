@@ -12,9 +12,10 @@ This page introduces a Zero-sum blockchain, the first scalable blockchain that c
 
 PoW based blockchain like Bitcoin faces several major issues as follows
 
-PoW does consume a lot of energy
-PoW blockchains are not scalable in term of throughput. For example, Bitcoin on-chain tranasction processing of the bitcoin network is limited by the average block creation time of 10 minutes.
-With the popularity of cryptocurrency, the assumption of majority of honest mining power became very challenging. Some 51% attacks happen recently such as the attacks to the Ethereum Classic, Bitcoin Gold, Vertcoin...
+* PoW does consume a lot of energy
+* PoW blockchains are not scalable in term of throughput. For example, Bitcoin on-chain tranasction processing of the bitcoin network is limited by the average block creation time of 10 minutes.
+* With the popularity of cryptocurrency, the assumption of majority of honest mining power became very challenging. Some 51% attacks happen recently such as the attacks to the Ethereum Classic, Bitcoin Gold, Vertcoin...
+
 Because of these issues, Proof-of-Stake was proposed to replace PoW. Several prominent PoS blockchains are Ouroboros, Snow White, and Algorand. However, without the uses of mining resources, these PoS based blockchains all suffer from costless simulation attacks such as long-range or nothing-at-stake attacks. There are many solutions to protect PoS protocols against these attacks. But people are still believe in PoW than PoS because of future unforseen security problems. Moreover, with PoS a small group of wealthy stakers can control the entire network. If and when that happens, a PoS system will be no different from a central banking fiat system.
 
 Therefore, I suggest that pure PoS based systems should be only used for other applications than cryptocurrency, such as supply-chain managment, healthcase. Other applications that you can untilize the decentralization, immutability, traceability, or trackability of blockchain. Whereas for cryptocurrency purposes, a PoW-based or hybrid PoW-PoS is best suited.
