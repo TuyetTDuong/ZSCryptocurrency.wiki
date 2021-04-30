@@ -8,7 +8,9 @@ This page introduces a Zero-sum blockchain, the first scalable blockchain that c
 
 ## 2, Introduction
 
-### 2.1 Proof-of-work vs Proof-of-stake: PoW based blockchain like Bitcoin faces several major issues as follows
+### 2.1 Proof-of-work vs Proof-of-stake: 
+
+PoW based blockchain like Bitcoin faces several major issues as follows
 
 PoW does consume a lot of energy
 PoW blockchains are not scalable in term of throughput. For example, Bitcoin on-chain tranasction processing of the bitcoin network is limited by the average block creation time of 10 minutes.
