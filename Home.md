@@ -20,7 +20,8 @@ Because of these issues, Proof-of-Stake was proposed to replace PoW. Several pro
 
 Therefore, I suggest that pure PoS based systems should be only used for other applications than cryptocurrency, such as supply-chain managment, healthcase. Other applications that you can untilize the decentralization, immutability, traceability, or trackability of blockchain. Whereas for cryptocurrency purposes, a PoW-based or hybrid PoW-PoS is best suited.
 
-2### .2 2-hop/Twinscoin blockchain Pros and Cons: The 2-hop (Twinscoin) idea is to combine PoW and PoS to protect blockchain like Bitcoin in the presence of 51% attack. To successfully attack the blockchain systems, an adversary has to control the majority of resource including stake and computing power. Still, the throughput is as same as the throught of the PoW blockchain because each PoW is only assigned to a PoS.
+### 2.2 2-hop/Twinscoin blockchain Pros and Cons: 
+The 2-hop (Twinscoin) idea is to combine PoW and PoS to protect blockchain like Bitcoin in the presence of 51% attack. To successfully attack the blockchain systems, an adversary has to control the majority of resource including stake and computing power. Still, the throughput is as same as the throught of the PoW blockchain because each PoW is only assigned to a PoS.
 
 ## 3, Zero-sum Blockchain
 
