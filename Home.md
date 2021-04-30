@@ -35,5 +35,6 @@ _Security_: the adversary needs to have majority of both compuing power and stak
 
 ## 3.2 Novel Blockchains Structure 
 TBD
+/Users/hungnguyen/Desktop/Screen Shot 2021-04-30 at 3.48.52 PM.png
 ## 3.3 Novel Zero-sum Blockchain PoW/PoS Difficulty Adjustment Mechanism
 TBD
