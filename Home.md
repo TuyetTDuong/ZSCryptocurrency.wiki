@@ -18,7 +18,6 @@ PoW based blockchain like Bitcoin faces several major issues as follows
 
 Because of these issues, Proof-of-Stake was proposed to replace PoW. Several prominent PoS blockchains are Ouroboros, Snow White, and Algorand. However, without the uses of mining resources, these PoS based blockchains all suffer from costless simulation attacks such as long-range or nothing-at-stake attacks. There are many solutions to protect PoS protocols against these attacks. But people are still believe in PoW than PoS because of future unforseen security problems. Moreover, with PoS a small group of wealthy stakers can control the entire network. If and when that happens, a PoS system will be no different from a central banking fiat system.
 
-Therefore, I suggest that pure PoS based systems should be only used for other applications than cryptocurrency, such as supply-chain managment, healthcase. Other applications that you can untilize the decentralization, immutability, traceability, or trackability of blockchain. Whereas for cryptocurrency purposes, a PoW-based or hybrid PoW-PoS is best suited.
 
 ### 2.2 2-hop/Twinscoin blockchain Pros and Cons: 
 The 2-hop (Twinscoin) idea is to combine PoW and PoS to protect blockchain like Bitcoin in the presence of 51% attack. To successfully attack the blockchain systems, an adversary has to control the majority of resource including stake and computing power. Still, the throughput is as same as the throught of the PoW blockchain because each PoW is only assigned to a PoS.
